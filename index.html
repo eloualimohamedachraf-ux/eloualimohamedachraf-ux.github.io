@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Achraf Elouali | Cybersecurity Portfolio</title>
+<meta name="description" content="Cybersecurity student at ENSA Khouribga. Explore Mohamed Achraf Elouali’s VirtualBox cyber range, PKI deployment and detection projects.">
+<meta name="theme-color" content="#060b0e">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="main.css">
+<script defer src="land.js"></script><script defer src="globe.js"></script><script defer src="portfolio.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+<a class="brand" href="#home"><img src="mark.svg" alt="" width="46" height="36">Achraf Elouali</a>
+<nav id="nav">
+<a href="#home" data-fr="Accueil" class="active">Home</a><a href="#projects" data-fr="Projets">Projects</a><a href="#lab" data-fr="Labo">Cyber lab</a><a href="#skills" data-fr="Compétences">Skills</a><a href="#experience" data-fr="Parcours">Experience</a>
+</nav>
+<div class="tools"><div class="lang"><button id="en" lang="en" aria-label="English" aria-pressed="true">EN</button><i>/</i><button id="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button></div>
+<button id="openTerm" class="button" aria-label="Terminal"><span data-icon="terminal"></span><span>Terminal</span></button>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu" data-icon="menu"></button></div>
+</div></header>
+<main>
+<section id="home">
+<div class="wrap intro">
+<div class="copy">
+<div class="available"><i></i><span data-fr="Disponible pour un stage ou un emploi">Open to internships &amp; jobs</span></div>
+<h1>Mohamed Achraf<br><em>Elouali</em><b>.</b></h1>
+<h2 data-fr="Étudiant en cybersécurité">Cybersecurity Student</h2>
+<p data-fr="J’étudie la cybersécurité à l’ENSA Khouribga. Je crée des laboratoires virtuels pour tester des méthodes de détection et d’analyse des intrusions.">I study cybersecurity at ENSA Khouribga. I build virtual labs to test how security teams detect and investigate intrusions.</p>
+<div class="actions"><a class="button filled" href="#projects"><span data-icon="stack"></span><span data-fr="Voir mes projets">View projects</span></a>
+<a class="button" href="CV_Mohamed_Achraf_Elouali.pdf" download><span data-icon="download"></span><span data-fr="Télécharger le CV">Download CV</span></a></div>
+<div class="social"><a class="linkedin" aria-label="LinkedIn" data-icon="linkedin" href="https://www.linkedin.com/in/mohamed-achraf-elouali-6a4a40332/" target="_blank" rel="noopener"></a><a class="github" aria-label="GitHub" data-icon="github" hidden></a><a href="mailto:eloualimohamedachraf@gmail.com" aria-label="Email" data-icon="mail"></a><i></i><span data-icon="pin"></span><span data-fr="Khouribga, Maroc">Khouribga, Morocco</span></div>
+</div>
+<div class="visual">
+<canvas id="world" width="800" height="800" tabindex="0" aria-label="Rotating globe. Drag or use arrow keys."></canvas>
+<div class="globeInfo"><span data-icon="rotate"></span><span data-fr="Glisser pour tourner">Drag to rotate</span><button id="pause" aria-label="Pause" data-icon="pause"></button></div>
+</div>
+</div>
+</section>
+<section id="projects" class="block"><div class="wrap">
+<div class="eyebrow" data-fr="Portfolio">Portfolio</div><h2 data-fr="Projets sélectionnés">Selected projects</h2><div class="cards" id="cards"></div>
+</div></section>
+<section id="lab" class="block"><div class="wrap">
+<div class="eyebrow" data-fr="Labo VirtualBox">VirtualBox lab</div><h2 data-fr="Architecture du cyber range">Cyber range architecture</h2>
+<p class="lead" data-fr="Sélectionnez une machine pour découvrir son rôle et ses connexions. Ce schéma reproduit la configuration de six machines virtuelles, sans accès au réseau réel.">Select a machine to see its role and connections. This model reflects the configuration of six virtual machines and has no access to the live network.</p>
+<div class="labBox"><div class="diagram">
+<div class="tabs"><button aria-pressed="true" data-fr="Segmentation">Segmentation</button><button aria-pressed="false" data-fr="Provisionnement">Provisioning</button></div>
+<div class="nodes"><svg viewBox="0 0 100 100" preserveAspectRatio="none" id="cables" aria-hidden="true"></svg></div>
+</div><aside id="details" aria-live="polite"></aside></div>
+</div></section>
+<section class="block" id="skills"><div class="wrap"><div class="eyebrow" data-fr="Boîte à outils">Toolkit</div><h2 data-fr="Compétences techniques">Technical skills</h2><div id="toolkit"></div></div></section>
+<section class="block" id="experience"><div class="wrap"><div class="eyebrow" data-fr="Parcours">Background</div><h2 data-fr="Expérience et formation">Experience &amp; education</h2><div id="timeline"></div></div></section>
+</main>
+<footer><div class="wrap">
+<h2 data-fr="Prenons contact">Get in touch</h2>
+<p data-fr="Je recherche un stage ou un premier emploi en cybersécurité.">I’m looking for an internship or an entry-level role in cybersecurity.</p>
+<div class="actions"><a href="mailto:eloualimohamedachraf@gmail.com" class="button filled"><span data-icon="mail"></span>eloualimohamedachraf@gmail.com</a><a class="linkedin button" href="https://www.linkedin.com/in/mohamed-achraf-elouali-6a4a40332/" target="_blank" rel="noopener"><span data-icon="linkedin"></span>LinkedIn</a><a class="github button" hidden><span data-icon="github"></span>GitHub</a></div>
+<small>© Mohamed Achraf Elouali</small>
+</div></footer>
+<dialog id="shell" aria-label="Terminal"><div class="bar"><span data-icon="terminal"></span>achraf@portfolio<button class="close" aria-label="Close" data-icon="close"></button></div>
+<div id="log" role="log"></div><form id="prompt"><label for="cmd">achraf:~$</label><input id="cmd" maxlength="96" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="Command"></form><div id="commands"></div></dialog>
+<dialog id="project" aria-labelledby="projectTitle"><button class="close" aria-label="Close" data-icon="close"></button><div id="study"></div></dialog>
+</body></html>
